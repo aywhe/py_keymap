@@ -1,0 +1,26 @@
+{
+    "replacement_map": {
+        "k": "z",
+        ";": "shift"
+    },
+    "mouse_map": {
+        "j":"mouse_left_button",
+        "u":"mouse_right_button",
+        "i":"mouse_middle_button",
+        "o":"mouse_scroll_up",
+        "l":"mouse_scroll_down"
+    },
+    "suppress":{
+        "g":false,
+        "h":false,
+        "y":false,
+        "b":false
+    },
+    "mouse_move_distance":100,
+    "mouse_position":{
+        "g":[0, 457],
+        "h":[1462, 457],
+        "y":[731, 0],
+        "b":[731, 914]
+    }
+}
